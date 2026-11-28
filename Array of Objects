@@ -1,0 +1,24 @@
+#include&lt;iostream&gt;
+#include&lt;string&gt;
+using namespace std;
+class Student
+{
+String name;
+public:
+void Display()
+{
+cout&lt;&lt;”Enter name: ”;
+cin&gt;&gt;name;
+cout&lt;&lt;”Hello ”&lt;&lt;name&lt;&lt;endl;
+
+}
+
+};
+int main()
+{
+Student s1[3];
+s1[0].Display();
+s1[1].Display();
+s1[2].Display();
+return 0;
+}
